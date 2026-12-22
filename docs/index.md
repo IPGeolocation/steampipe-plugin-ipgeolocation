@@ -43,7 +43,7 @@ where
 
 - **[Table: ipgeolocation_ip](https://hub.steampipe.io/plugins/ipgeolocation/ipgeolocation/tables/ipgeolocation_ip)** — full geolocation, network, timezone, and hostname data for any IP
 - **[Table: ipgeolocation_security](https://hub.steampipe.io/plugins/ipgeolocation/ipgeolocation/tables/ipgeolocation_security)** — VPN, proxy, Tor, relay, bot, spam, and threat score signals
-- **[Table: ipgeolocation_abuse](https://hub.steampipe.io/plugins/ipgeolocation/ipgeolocation/tables/ipgeolocation_abuse)** — abuse contact emails, phone numbers, and responsible organisation
+- **[Table: ipgeolocation_abuse](https://hub.steampipe.io/plugins/ipgeolocation/ipgeolocation/tables/ipgeolocation_abuse)** — abuse contact emails, phone numbers, and responsible organization
 - **[Table: ipgeolocation_asn](https://hub.steampipe.io/plugins/ipgeolocation/ipgeolocation/tables/ipgeolocation_asn)** — ASN details, announced routes, peers, upstreams, downstreams, and WHOIS
 
 ## Installation
