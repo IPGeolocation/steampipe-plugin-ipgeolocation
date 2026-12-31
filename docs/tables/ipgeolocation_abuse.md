@@ -49,7 +49,7 @@ where
 | route | text | CIDR block covering the IP |
 | country | text | ISO alpha-2 country of registrant |
 | name | text | Abuse contact or IRT name |
-| organization | text | Responsible organisation |
+| organization | text | Responsible organization |
 | kind | text | Contact kind (e.g. "group") |
 | address | text | Postal address |
 | emails | jsonb | Array of abuse email addresses |
