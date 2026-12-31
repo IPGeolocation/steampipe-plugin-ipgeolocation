@@ -1,3 +1,8 @@
+## v0.1.8 [2026-12-31]
+
+- Updated Go to 1.26.12, `golang.org/x/net` to 0.64.0, and OpenTelemetry to 1.47.0, which fix known security vulnerabilities (GO-2026-6974, GO-2026-6975, GO-2026-7037, GO-2026-7039, GO-2026-7049, GO-2026-7051, and GO-2026-7052). Release binaries are built with Go 1.26.12, and building from source needs Go 1.26.12 or later.
+- `ipgeolocation_ip`: corrected the `connection_type` column description. Its examples are now values the API returns, such as Fiber, DSL, Cable, or Mobile, instead of Corporate, ISP, and Hosting. The tables and SQL queries work the same way.
+
 ## v0.1.7 [2026-11-11]
 
 - Release binaries are built with Go 1.26.11, which fixes GO-2026-6859 (an HTTP/1 server crash in `net/http`). Building from source needs Go 1.26.11 or later. The tables and SQL queries work the same way.
