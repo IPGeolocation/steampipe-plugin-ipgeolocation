@@ -139,10 +139,10 @@ where
 | asn | text | ASN used for lookup (when queried by ASN) |
 | as_number | text | AS number e.g. "AS15169" |
 | asn_name | text | Short registered ASN name |
-| organization | text | Organisation owning the ASN |
+| organization | text | Organization owning the ASN |
 | country | text | ISO alpha-2 country of registration |
 | type | text | ASN type: ISP, HOSTING, EDUCATION, GOVERNMENT, BUSINESS |
-| domain | text | Organisation's primary domain |
+| domain | text | Organization's primary domain |
 | date_allocated | text | Allocation date (YYYY-MM-DD) |
 | allocation_status | text | e.g. "assigned" |
 | rir | text | Regional Internet Registry (ARIN, RIPE, APNIC, LACNIC, AFRINIC) |

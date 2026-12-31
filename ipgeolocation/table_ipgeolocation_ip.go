@@ -193,7 +193,7 @@ func ipGeolocationColumns() []*plugin.Column {
 		{
 			Name:        "connection_type",
 			Type:        proto.ColumnType_STRING,
-			Description: "Connection type (e.g. Corporate, ISP, Hosting).",
+			Description: "Connection type, such as Fiber, DSL, Cable, or Mobile.",
 			Transform:   transform.FromField("network.connection_type"),
 		},
 
